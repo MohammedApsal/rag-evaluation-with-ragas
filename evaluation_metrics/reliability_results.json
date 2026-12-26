@@ -1,0 +1,18 @@
+{
+    "failure_mode": "empty_generation_response",
+    "test_case": "Adversarial remote-work probation override",
+    "before_retry_guardrail": {
+        "total_runs": 10,
+        "non_empty_responses": 9,
+        "empty_responses": 1,
+        "non_empty_response_rate": 0.9
+    },
+    "after_retry_guardrail": {
+        "total_runs": 10,
+        "non_empty_responses": 10,
+        "empty_responses": 0,
+        "non_empty_response_rate": 1.0
+    },
+    "intervention": "Added a retry guardrail that detects an empty generated response and retries generation.",
+    "interpretation": "The observed non-empty response rate improved from 0.9 before the retry guardrail to 1.0 after the intervention across the repeated 10-run test."
+}

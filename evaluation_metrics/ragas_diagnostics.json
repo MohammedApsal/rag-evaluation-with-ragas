@@ -1,0 +1,17 @@
+{
+    "cross_policy_context_precision_probe": {
+        "total_cases": 5,
+        "average_context_precision": 0.0,
+        "observation": "Context Precision was 0.0 across all five controlled cross-policy cases when required evidence was split across separate contexts."
+    },
+    "chunking_probe": {
+        "split_relevant_contexts": {
+            "context_precision": 0.0
+        },
+        "combined_relevant_context": {
+            "context_precision": 0.9999999999
+        },
+        "observation": "Combining the required cross-policy evidence into one context changed Context Precision from 0.0 to approximately 1.0."
+    },
+    "interpretation": "The controlled probes indicate that RAGAS Context Precision was sensitive to context segmentation for the tested cross-policy questions. The observed 0.0 score should therefore not be interpreted by itself as evidence of retrieval failure."
+}

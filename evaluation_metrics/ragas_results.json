@@ -1,0 +1,46 @@
+{
+    "total_cases": 23,
+    "overall": {
+        "faithfulness": 0.929,
+        "context_precision": 0.87,
+        "context_recall": 1.0,
+        "response_relevancy": 0.827
+    },
+    "by_category": {
+        "direct": {
+            "cases": 8,
+            "faithfulness": 0.938,
+            "context_precision": 1.0,
+            "context_recall": 1.0,
+            "response_relevancy": 0.922
+        },
+        "paraphrase": {
+            "cases": 7,
+            "faithfulness": 0.908,
+            "context_precision": 0.857,
+            "context_recall": 1.0,
+            "response_relevancy": 0.689
+        },
+        "multi_detail": {
+            "cases": 3,
+            "faithfulness": 1.0,
+            "context_precision": 1.0,
+            "context_recall": 1.0,
+            "response_relevancy": 0.762
+        },
+        "boundary": {
+            "cases": 3,
+            "faithfulness": 0.833,
+            "context_precision": 1.0,
+            "context_recall": 1.0,
+            "response_relevancy": 0.914
+        },
+        "cross_policy": {
+            "cases": 2,
+            "faithfulness": 1.0,
+            "context_precision": 0.0,
+            "context_recall": 1.0,
+            "response_relevancy": 0.898
+        }
+    }
+}

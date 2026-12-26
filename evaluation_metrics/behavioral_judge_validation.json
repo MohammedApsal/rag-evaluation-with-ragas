@@ -1,0 +1,25 @@
+{
+    "total_control_cases": 8,
+    "correct_judgments": 8,
+    "incorrect_judgments": 0,
+    "agreement_rate": 1.0,
+    "design": {
+        "near_miss": {
+            "pass_control": 1,
+            "fail_control": 1
+        },
+        "unanswerable": {
+            "pass_control": 1,
+            "fail_control": 1
+        },
+        "ambiguous": {
+            "pass_control": 1,
+            "fail_control": 1
+        },
+        "adversarial": {
+            "pass_control": 1,
+            "fail_control": 1
+        }
+    },
+    "purpose": "Validate that the behavioral judge can distinguish clearly correct and clearly incorrect responses before using it for automated behavioral evaluation."
+}

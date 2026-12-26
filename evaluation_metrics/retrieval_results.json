@@ -1,0 +1,7 @@
+{
+    "total_cases": 29,
+    "hit_at_1": 0.931,
+    "hit_at_3": 1.0,
+    "mrr": 0.966,
+    "required_policy_recall_at_3": 1.0
+}
