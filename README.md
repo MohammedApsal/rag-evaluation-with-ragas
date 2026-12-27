@@ -1,5 +1,7 @@
 # RAG Evaluation System with RAGAS — Behavioral Testing, Diagnostics & Reliability
 
+**[Open live demo on Streamlit](https://apsal-ragas-dashboard.streamlit.app/)**
+
 An evaluation-focused Retrieval-Augmented Generation (RAG) project for answering HR policy questions, with **RAGAS as the primary RAG evaluation framework**.
 
 The project goes beyond building a working RAG pipeline. It systematically evaluates retrieval, generation, grounding, ambiguity handling, abstention, adversarial robustness, metric behavior, holdout generalization, and generation reliability.
