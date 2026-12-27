@@ -52,6 +52,22 @@
 .eval-sub, .eval-foot {color: var(--muted); font-size: .97rem}
 .eval-heading {font-size: 1.18rem; font-weight: 700; letter-spacing: -.02em}
 .eval-cards {display: grid; grid-template-columns: repeat(4, 1fr); gap: .85rem}
+.live-scores {display: grid; grid-template-columns: repeat(3, 1fr); gap: .85rem}
+.live-scores:has(.eval-card:nth-child(4):last-child) {grid-template-columns: repeat(4, 1fr)}
+.extract {font-size: 1.12rem; line-height: 1.55; overflow-wrap: anywhere}
+.extract + .extract {margin-top: .9rem}
+.extract .page {color: var(--accent); font-size: .84rem; font-weight: 700; margin-bottom: .2rem}
+.passage {overflow-wrap: anywhere}
+[data-testid="stMain"] [data-testid="stFileUploaderDropzone"] {
+    background: var(--paper);
+    border: 1.5px dashed var(--accent);
+    border-radius: 14px;
+    padding: 1.65rem 1.1rem;
+}
+[data-testid="stMain"] [data-testid="stFormSubmitButton"] button {
+    background: #08776c; border-color: #08776c; color: white;
+}
+[data-testid="stMain"] [data-testid="stFormSubmitButton"] button:hover {background: #055e54}
 .eval-card, .eval-chart {
     border: 1px solid var(--line);
     background: var(--paper);
@@ -90,6 +106,7 @@
 .eval-note b {display: block; margin-bottom: .18rem}
 .eval-foot {font-size: .86rem; margin-top: .5rem}
 @media (max-width: 820px) {
+    .live-scores, .live-scores:has(.eval-card:nth-child(4):last-child) {grid-template-columns: repeat(2, 1fr)}
     .eval-cards {grid-template-columns: repeat(2, 1fr); gap: .65rem}
     .eval-card, .eval-chart {padding: .85rem}
     [data-testid="stMain"] [data-baseweb="tab-list"] {gap: 1rem}

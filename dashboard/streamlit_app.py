@@ -177,13 +177,21 @@ def render_behavior():
          "This test measured whether an answer appeared. It did not score its correctness.")
 
 
-st.set_page_config(page_title="RAGAS · HR policy evaluation", page_icon=":material/analytics:", layout="wide")
+st.set_page_config(page_title="RAGAS · PDF evaluation", page_icon=":material/analytics:", layout="wide")
 st.html(APP / "dashboard.css")
 st.html("""
-    <div class="eval-brand"><span class="mark"><i></i><i></i><i></i></span>RAGAS &nbsp;/&nbsp; HR POLICY</div>
-    <h1 class="eval-title">RAG evaluation dashboard</h1>
-    <div class="eval-sub">Saved results for an HR policy assistant using GPT-OSS 20B and MiniLM retrieval.</div>
+    <div class="eval-brand"><span class="mark"><i></i><i></i><i></i></span>RAGAS &nbsp;/&nbsp; EVALUATION LAB</div>
+    <h1 class="eval-title">Document Q&amp;A</h1>
 """)
+workspace = st.radio("Workspace", ["Live PDF", "Saved HR benchmarks"],
+                     horizontal=True, label_visibility="collapsed")
+if workspace != "Saved HR benchmarks":
+    from live import render_live
+
+    render_live()
+    st.stop()
+
+st.html('<div class="eval-sub">Saved HR policy results using GPT-OSS 20B and MiniLM retrieval.</div>')
 quality, retrieval, behavior = st.tabs(["Answer quality", "Retrieval", "Behavior & reliability"])
 with quality:
     render_quality(read("ragas_results"))
